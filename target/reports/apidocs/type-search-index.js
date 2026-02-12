@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"deportes","l":"Jugador"},{"p":"deportes","l":"Partido"}];updateSearchResults();

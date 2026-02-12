@@ -1,0 +1,48 @@
+-J-Duser.language=
+-J-Duser.country=
+@options
+@packages
+-encoding
+'UTF-8'
+-protected
+--release
+21
+-sourcepath
+'/Users/ana/NetBeansProjects/Partido/src/main/java'
+-author
+-bottom
+'Copyright &#169; 2026. All rights reserved.'
+-charset
+'UTF-8'
+-d
+'/Users/ana/NetBeansProjects/Partido/target/reports/apidocs'
+-docencoding
+'UTF-8'
+-doctitle
+'Partido 1.0-SNAPSHOT API'
+-use
+-version
+-windowtitle
+'Partido 1.0-SNAPSHOT API'
+deportes
+/Users/ana/NetBeansProjects/Partido/src/main/java/.DS_Store = 1770907722461
+/Users/ana/NetBeansProjects/Partido/src/main/java = 1770908713120
+/Users/ana/NetBeansProjects/Partido/target/reports/apidocs/tag-search-index.js = 1770909531514
+/Users/ana/NetBeansProjects/Partido/target/reports/apidocs/overview-tree.html = 1770909531509
+/Users/ana/NetBeansProjects/Partido/target/reports/apidocs/module-search-index.js = 1770909531514
+/Users/ana/NetBeansProjects/Partido/target/reports/apidocs/index.html = 1770909531519
+/Users/ana/NetBeansProjects/Partido/target/reports/apidocs/package-search-index.js = 1770909531514
+/Users/ana/NetBeansProjects/Partido/target/reports/apidocs/link.svg = 1770909531525
+/Users/ana/NetBeansProjects/Partido/target/reports/apidocs/index-all.html = 1770909531518
+/Users/ana/NetBeansProjects/Partido/target/reports/apidocs/allpackages-index.html = 1770909531514
+/Users/ana/NetBeansProjects/Partido/target/reports/apidocs/member-search-index.js = 1770909531514
+/Users/ana/NetBeansProjects/Partido/target/reports/apidocs/copy.svg = 1770909531525
+/Users/ana/NetBeansProjects/Partido/target/reports/apidocs/script.js = 1770909531524
+/Users/ana/NetBeansProjects/Partido/target/reports/apidocs/stylesheet.css = 1770909531524
+/Users/ana/NetBeansProjects/Partido/target/reports/apidocs/search-page.js = 1770909531526
+/Users/ana/NetBeansProjects/Partido/target/reports/apidocs/help-doc.html = 1770909531523
+/Users/ana/NetBeansProjects/Partido/target/reports/apidocs/element-list = 1770909531499
+/Users/ana/NetBeansProjects/Partido/target/reports/apidocs/search.html = 1770909531518
+/Users/ana/NetBeansProjects/Partido/target/reports/apidocs/allclasses-index.html = 1770909531513
+/Users/ana/NetBeansProjects/Partido/target/reports/apidocs/type-search-index.js = 1770909531514
+/Users/ana/NetBeansProjects/Partido/target/reports/apidocs/search.js = 1770909531526
